@@ -1,55 +1,33 @@
 MVUTU PRODUCTION — SITE WEB
 
-CONTENU
-- index.html : page principale
-- style.css : design et adaptation mobile
-- apps.js : liste des applications et liens de téléchargement
-- script.js : affichage automatique des cartes
-- assets/ : logos et icônes
+FICHIERS (tous au même niveau, aucun dossier)
+- index.html      : la page du site
+- style.css       : le design
+- script.js       : affichage automatique des applications
+- apps.js         : tes applications, e-mail et réseaux sociaux (le fichier à modifier)
+- logo.svg        : logo MVUTU PRODUCTION
+- developpeur.jpg  : ta photo (section À propos)
+- tutondele-1.jpg, tutondele-2.jpg : captures d’écran de Tutondele
+- logo_tutondele.png : icône de Tutondele
 
-PUBLICATION GRATUITE SUR GITHUB PAGES
-1. Connecte-toi à https://github.com
-2. Crée un nouveau dépôt nommé exactement : mvutu-production
-3. Choisis Public et crée le dépôt.
-4. Dans le dépôt, clique Add file > Upload files.
-5. Décompresse ce ZIP sur ton appareil puis téléverse le CONTENU du dossier (index.html, style.css, apps.js, script.js, README-FR.txt et le dossier assets). Ne téléverse pas uniquement le ZIP.
-6. Clique Commit changes.
-7. Ouvre Settings > Pages.
-8. Dans Build and deployment, choisis Deploy from a branch.
-9. Choisis branch main et folder /(root), puis Save.
-10. Attends la publication. L'adresse sera :
-    https://TON-PSEUDO.github.io/mvutu-production/
+PUBLIER SUR GITHUB PAGES
+1. Ouvre ton dépôt du site sur github.com.
+2. Add file > Upload files, puis glisse TOUS les fichiers ci-dessus (pas le ZIP).
+3. Commit changes.
+4. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+5. Adresse : https://TON-PSEUDO.github.io/NOM-DU-DEPOT/
 
-AJOUTER LES APK
-Recommandation : utilise GitHub Releases pour chaque application :
-- Ouvre le dépôt de l'application, puis Releases > Create a new release.
-- Ajoute le fichier .apk à la release et publie-la.
-- Copie le lien direct de l'asset APK.
-- Ouvre apps.js et colle ce lien entre les guillemets de downloadUrl.
-- Mets aussi à jour version et size.
-- Téléverse apps.js modifié dans le dépôt du site.
+AJOUTER UN E-MAIL ET DES RÉSEAUX
+Dans apps.js, remplis contact.email et contact.socials.
 
-AJOUTER D'AUTRES APPLICATIONS
-Dans apps.js, ajoute un autre objet dans le tableau apps. Exemple :
-{
-  name: "Nom de l'application",
-  description: "Description courte",
-  version: "1.0.0",
-  size: "25 Mo",
-  category: "Application Android",
-  icon: "assets/mon-icone.png",
-  downloadUrl: "LIEN_DIRECT_DE_L_APK"
-}
-
-RÉSEAUX SOCIAUX
-Dans apps.js, complète le tableau socials :
-const socials = [
-  { label: "Facebook", url: "https://facebook.com/TON-PROFIL" },
-  { label: "TikTok", url: "https://tiktok.com/@TON-COMPTE" }
-];
+AJOUTER UNE AUTRE APPLICATION
+Le site accepte autant d’applications que tu veux. Dans apps.js, duplique le bloc { ... } de Tutondele (sépare les blocs par une virgule) : change name, description, version, size, icon (nom du fichier image placé à côté d’index.html) et downloadUrl.
 
 IMPORTANT
-- Le dépôt du site doit être public pour GitHub Pages avec GitHub Free.
-- Le site est public : ne mets aucun mot de passe, clé privée, fichier personnel ou donnée confidentielle dans ce dépôt.
-- GitHub Pages héberge les fichiers du site statique, pas un serveur PHP/Python.
-- Les APK volumineux sont à héberger séparément. Vérifie les limites et conditions actuelles de GitHub Releases et de tout service de stockage utilisé.
+Le site est public : ne mets aucun mot de passe ni fichier confidentiel dans le dépôt.
+
+COMPTEUR DE TÉLÉCHARGEMENTS
+Le site affiche automatiquement le nombre de téléchargements de chaque APK hébergé dans GitHub Releases (lien du type https://github.com/.../releases/download/.../fichier.apk). Le compteur est celui de GitHub : il augmente à chaque téléchargement du fichier et se met à jour toutes les 10 minutes environ. Avec un lien Google Drive, il n'est pas disponible.
+
+CAPTURES D’ÉCRAN D’UNE APPLICATION
+Dans apps.js, ajoute screenshots: ["capture-1.jpg", "capture-2.jpg"] dans le bloc de l’application, et place les images à côté d’index.html. Elles défilent sur le côté et s’agrandissent au clic.
