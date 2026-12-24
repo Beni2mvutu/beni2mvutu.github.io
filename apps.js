@@ -7,13 +7,23 @@
 const apps = [
   {
     name: "Tutondele",
-    description: "Lisez et écrivez en Mandombe : scannez un texte en alphabet latin et obtenez sa version en écriture Mandombe.",
+    description: "Lisez et écrivez en Mandombe : scannez un texte avec l’appareil photo, dictez-le ou tapez-le en français, et obtenez sa version en écriture Mandombe.",
     version: "1.0.0",
-    size: "", // ex. "25 Mo" (laisse vide pour ne pas l’afficher)
+    size: "62 Mo", // laisse vide ("") pour ne pas l’afficher
     category: "Kimbanguiste · Android",
     icon: "logo_tutondele.png",
-    screenshots: ["tutondele-1.jpg", "tutondele-2.jpg"], // captures d’écran (images à côté d’index.html)
+    screenshots: ["tutondele-1.jpg", "tutondele-2.jpg", "tutondele-4.jpg", "tutondele-5.jpg", "tutondele-6.jpg"], // captures d’écran (images à côté d’index.html)
     downloadUrl: "https://github.com/Beni2mvutu/MVUTU_PRODUCTION/releases/download/v1.0.0-MVUTU-PRODUCTION/TUTONDELE_ANDROID_V1.apk"
+  },
+  {
+    name: "Makaya",
+    description: "Écrivez en Mandombe, simplement : éditeur de documents, syllabes, calculatrice, jeux et traduction vers le Mandombe.",
+    version: "1.0.0",
+    size: "15 Mo",
+    category: "Kimbanguiste · Android",
+    icon: "logo_makaya.png",
+    screenshots: ["makaya-1.jpg", "makaya-2.jpg", "makaya-3.jpg", "makaya-4.jpg"],
+    downloadUrl: "https://github.com/Beni2mvutu/MVUTU_PRODUCTION/releases/download/v1.0.0-MVUTU-PRODUCTION/MAKAYA_ANDROID_V1.apk"
   }
   // Pour ajouter une autre application : copie le bloc ci-dessous, enlève les // et remplis-le.
   // ,{

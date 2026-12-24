@@ -7,8 +7,11 @@ FICHIERS (tous au même niveau, aucun dossier)
 - apps.js         : tes applications, e-mail et réseaux sociaux (le fichier à modifier)
 - logo.svg        : logo MVUTU PRODUCTION
 - developpeur.jpg  : ta photo (section À propos)
-- tutondele-1.jpg, tutondele-2.jpg : captures d’écran de Tutondele
+- accueil-1.jpg, accueil-2.jpg : images de la page d’accueil
+- tutondele-1, 2, 4, 5, 6 (.jpg) : captures d’écran de Tutondele
 - logo_tutondele.png : icône de Tutondele
+- makaya-1 à makaya-4 (.jpg) : captures d’écran de Makaya
+- logo_makaya.png : icône de Makaya
 
 PUBLIER SUR GITHUB PAGES
 1. Ouvre ton dépôt du site sur github.com.
@@ -21,7 +24,7 @@ AJOUTER UN E-MAIL ET DES RÉSEAUX
 Dans apps.js, remplis contact.email et contact.socials.
 
 AJOUTER UNE AUTRE APPLICATION
-Le site accepte autant d’applications que tu veux. Dans apps.js, duplique le bloc { ... } de Tutondele (sépare les blocs par une virgule) : change name, description, version, size, icon (nom du fichier image placé à côté d’index.html) et downloadUrl.
+Le site accepte autant d’applications que tu veux. Dans apps.js, duplique un bloc { ... } (sépare les blocs par une virgule) : change name, description, version, size, icon (nom du fichier image placé à côté d’index.html) et downloadUrl.
 
 IMPORTANT
 Le site est public : ne mets aucun mot de passe ni fichier confidentiel dans le dépôt.
